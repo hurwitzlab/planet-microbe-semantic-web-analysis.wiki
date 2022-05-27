@@ -45,7 +45,7 @@ tar –xvzf tarql-1.2.tar.gz
 ```
 *Had to manually type the second command, this copying it from text doesn't work (not sure why)*
 
-Add a similar line to the `.bash_profile`
+Add similar lines to the `.bash_profile` make sure the path and username are correct.
 
 ```
 # Tarql
@@ -64,7 +64,7 @@ wget https://dlcdn.apache.org/jena/binaries/apache-jena-4.5.0.tar.gz
 tar –xvzf apache-jena-4.5.0.tar.gz
 ```
 
-Add a similar line to the `.bash_profile`
+Add similar lines to the `.bash_profile` make sure the path and username are correct.
 
 ```
 # Apache Jena
@@ -80,17 +80,14 @@ See [downloads page](https://jena.apache.org/download/index.cgi)
 get the latest `apache-jena-fuseki-X.X.X.tar.gz`
 
 ```
-wget https://dlcdn.apache.org/jena/binaries/apache-jena-fuseki-4.3.2.tar.gz
-tar -xvzf apache-jena-fuseki-4.3.2.tar.gz
+wget https://dlcdn.apache.org/jena/binaries/apache-jena-fuseki-4.5.0.tar.gz
+tar -xvzf apache-jena-fuseki-4.5.0.tar.gz
 ```
 
-Add the following to the bash_profile: 
+Add similar lines to the `.bash_profile` make sure the path and username are correct.
 
 ```
 # Apache fuseki
-export FUSEKI_HOME=/home/u19/kblumberg/apache-jena-fuseki-4.3.2
+export FUSEKI_HOME=/home/u19/kblumberg/bin/apache-jena-fuseki-4.5.0
 export PATH=$PATH:$FUSEKI_HOME
 ```
-
-it works in `test` I ran `fuseki-server` and it started.
-
