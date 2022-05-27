@@ -24,8 +24,7 @@ wget https://download.java.net/java/GA/jdk12.0.2/e482c34c86bd4bf8b56c0b35558996b
 tar -xvzf openjdk-12.0.2_linux-x64_bin.tar.gz
 ```
 
-
-Add similar lines to the bash_profile make sure the path and username are correct. Instructions based on [this page](https://www.java67.com/2016/06/how-to-set-javahome-and-path-in-linux.html)
+Add similar lines to the `.bash_profile` make sure the path and username are correct. Instructions based on [this page](https://www.java67.com/2016/06/how-to-set-javahome-and-path-in-linux.html)
 
 ```
 # Java12
@@ -38,39 +37,22 @@ export PATH=$JAVA_12_HOME/bin:$PATH
 
 *requires java 1.8 or above*
 
-Option 1) Trying this
-
 From https://tarql.github.io/docs/ links to https://github.com/tarql/tarql/releases
 
 ```
 wget https://github.com/tarql/tarql/releases/download/v1.2/tarql-1.2.tar.gz
-```
-
-```
 tar –xvzf tarql-1.2.tar.gz
 ```
-*Had to manually type this copying from text editor didn't work don't know why*
+*Had to manually type the second command, this copying it from text doesn't work (not sure why)*
 
-This seems to have worked now test TARQL
-
-location of tarql `/home/u19/kblumberg/tarql-1.2/bin/tarql`
-
-```
-/home/u19/kblumberg/tarql-1.2/bin/tarql sample-2.sparql TechCrunchcontinentalUSA.csv
-```
-This works. Now add `/home/u19/kblumberg/tarql-1.2` to path.
-
-`vim ~/.bash_profile`
+Add a similar line to the `.bash_profile`
 
 ```
 # Tarql
-export PATH=$PATH:/home/u19/kblumberg/tarql-1.2/bin //Add this line to the bash_profile
+export PATH=$PATH:/home/u19/kblumberg/bin/tarql-1.2/bin 
 ```
 
 `source ~/.bash_profile`
-
-
-now tarql works e.g. `tarql sample-2.sparql TechCrunchcontinentalUSA.csv`
 
 
 ## [Apache Jena](https://jena.apache.org/)
