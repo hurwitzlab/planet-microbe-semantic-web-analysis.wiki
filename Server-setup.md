@@ -6,6 +6,7 @@ The follow notes are how to create and install the [planet-microbe-semantic-web-
 ## Dependencies 
 
 ```
+Java12
 jq
 python3
 wget
@@ -13,6 +14,26 @@ curl
 tarql
 Apache Jena
 ```
+
+## Java 12
+
+From openjdk https://jdk.java.net/archive/ use this (note the similar instructions from https://opensource.com/article/19/11/install-java-linux)
+
+```
+wget https://download.java.net/java/GA/jdk12.0.2/e482c34c86bd4bf8b56c0b35558996b9/10/GPL/openjdk-12.0.2_linux-x64_bin.tar.gz
+tar -xvzf openjdk-12.0.2_linux-x64_bin.tar.gz
+```
+
+
+Add the following to the bash_profile after consulting [this page](https://www.java67.com/2016/06/how-to-set-javahome-and-path-in-linux.html)
+
+```
+# Java12
+export JAVA_12_HOME=/home/u19/kblumberg/bin/jdk-12.0.2/
+export PATH=$JAVA_12_HOME/bin:$PATH
+## if these are commented out java8 becomes the default
+```
+
 
 ## [TARQL](https://tarql.github.io/)
 
@@ -71,22 +92,7 @@ export PATH=$PATH:$JENA_HOME/bin
 
 Testing apache install `tdb2.tdbloader` gives a java error. Need to install java 12 without sudo Access. Made several attempts the following finaly worked. 
 
-From openjdk https://jdk.java.net/archive/ use this (note the similar instructions from https://opensource.com/article/19/11/install-java-linux)
 
-```
-wget https://download.java.net/java/GA/jdk12.0.2/e482c34c86bd4bf8b56c0b35558996b9/10/GPL/openjdk-12.0.2_linux-x64_bin.tar.gz
-tar -xvzf openjdk-12.0.2_linux-x64_bin.tar.gz
-```
-
-
-Add the following to the bash_profile after consulting [this page](https://www.java67.com/2016/06/how-to-set-javahome-and-path-in-linux.html)
-
-```
-# Java12
-export JAVA_12_HOME=/home/u19/kblumberg/bin/jdk-12.0.2/
-export PATH=$JAVA_12_HOME/bin:$PATH
-## if these are commented out java8 becomes the default
-```
 
 
 # Apache Jena Fuseki
