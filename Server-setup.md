@@ -60,20 +60,17 @@ export PATH=$PATH:/home/u19/kblumberg/bin/tarql-1.2/bin
 downloaded apache-jena-X.X.X.tar.gz from https://jena.apache.org/download/index.cgi
 
 ```
-wget https://dlcdn.apache.org/jena/binaries/apache-jena-4.3.2.tar.gz
-tar –xvzf apache-jena-4.3.2.tar.gz
+wget https://dlcdn.apache.org/jena/binaries/apache-jena-4.5.0.tar.gz
+tar –xvzf apache-jena-4.5.0.tar.gz
 ```
 
-Add the following to the bash_profile:
+Add a similar line to the `.bash_profile`
+
 ```
 # Apache Jena
-export JENA_HOME=/home/u19/kblumberg/apache-jena-4.3.2
+export JENA_HOME=/home/u19/kblumberg/bin/apache-jena-4.5.0
 export PATH=$PATH:$JENA_HOME/bin
 ```
-
-Testing apache install `tdb2.tdbloader` gives a java error. Need to install java 12 without sudo Access. Made several attempts the following finaly worked. 
-
-
 
 
 # Apache Jena Fuseki
