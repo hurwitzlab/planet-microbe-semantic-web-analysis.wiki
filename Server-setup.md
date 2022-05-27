@@ -25,13 +25,12 @@ tar -xvzf openjdk-12.0.2_linux-x64_bin.tar.gz
 ```
 
 
-Add the following to the bash_profile after consulting [this page](https://www.java67.com/2016/06/how-to-set-javahome-and-path-in-linux.html)
+Add similar lines to the bash_profile make sure the path and username are correct. Instructions based on [this page](https://www.java67.com/2016/06/how-to-set-javahome-and-path-in-linux.html)
 
 ```
 # Java12
 export JAVA_12_HOME=/home/u19/kblumberg/bin/jdk-12.0.2/
 export PATH=$JAVA_12_HOME/bin:$PATH
-## if these are commented out java8 becomes the default
 ```
 
 
